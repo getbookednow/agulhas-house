@@ -178,7 +178,7 @@ dialog::backdrop{background:rgba(11,33,49,.6)}
 .prog-dark h3{color:#fff}.prog-dark p{color:#c9d2d8}
 .prog-logo{width:56px;height:56px;margin-bottom:14px}
 .prog>img{height:auto}
-@media(max-width:819px){.hero-art{width:auto;height:100%;aspect-ratio:1200/760;left:50%;transform:translateX(-68.3%)}}
+@media(max-width:819px){.hero-art{width:auto;height:100%;aspect-ratio:1200/760;left:50%;transform:translateX(-55%);opacity:.45}}
 @media(max-width:819px){.art-coord,.art-label{display:none}}
 /* agency cross-link band + 4 programme cards */
 .agency-band{padding:28px 0;border-top:1px solid var(--line)}
