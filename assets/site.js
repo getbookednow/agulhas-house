@@ -158,3 +158,13 @@
     out.submit();
   }
 })();
+(function(){
+  var f=document.getElementById("enquiry");
+  if(f){f.addEventListener("submit",function(e){e.preventDefault();var x=f.elements;
+    var body="Name: "+x.name.value+"\nGroup size: "+x.size.value+"\nPreferred dates: "+x.dates.value+"\nInterest: "+x.interest.value;
+    location.href="mailto:hello@agulhas-house.co.za?subject="+encodeURIComponent("Group programme enquiry")+"&body="+encodeURIComponent(body);});}
+  if(!("IntersectionObserver" in window))return;
+  var els=document.querySelectorAll("main section:not(.hero) .wrap");
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target);}});},{threshold:.12});
+  els.forEach(function(el){el.classList.add("reveal");io.observe(el);});
+})();
