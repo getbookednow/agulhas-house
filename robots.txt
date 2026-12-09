@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://agulhas-house.co.za/sitemap.xml
