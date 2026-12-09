@@ -3,7 +3,7 @@
   var root = document.documentElement;
 
   /* ---------- language ---------- */
-  function getLang() {
+  function getLang() { return "en";
     var q = (location.search.match(/[?&]lang=(en|zh)/) || [])[1];
     if (q) return q;
     try { var s = localStorage.getItem("ah_lang"); if (s === "en" || s === "zh") return s; } catch (e) {}
