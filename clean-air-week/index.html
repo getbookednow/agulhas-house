@@ -21,7 +21,7 @@
 .caw-facts{background:#0b2131;color:#e9e4d8;padding:36px 0}
 .caw-facts .wrap{display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(min-width:820px){.caw-facts .wrap{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.caw-facts div{border-top:1px solid var(--gold);padding-top:12px}
+.caw-facts .wrap>div{border-top:1px solid var(--gold);padding-top:12px}
 .caw-facts strong{display:block;font:500 26px/1.15 var(--serif);color:#fff;margin-bottom:4px}
 .caw-facts span{font-size:14px;color:#c9d2d8}
 .days{list-style:none;padding:0;margin:32px 0 0;border-top:1px solid var(--line)}
@@ -33,9 +33,10 @@
 @media(min-width:820px){.incl{grid-template-columns:1fr 1fr;gap:48px}}
 .incl ul{padding-left:20px;margin:10px 0 0}.incl li{margin:6px 0}
 .ref-box{display:inline-block;margin-top:20px;border:1px solid var(--gold);color:#f1ece2;padding:10px 14px;border-radius:2px;font-size:15px}
+.ref-box[hidden]{display:none}
 .ref-box b{color:var(--gold)}
 .msg-box{width:100%;min-height:150px;font:15px/1.5 var(--sans);padding:12px;border:1px solid #cfc8b8;border-radius:2px;background:#fff;color:var(--ink)}
-.small{font-size:13px;color:var(--muted)}
+p.small{font-size:13px;color:var(--muted)}
 </style>
 </head>
 <body>
