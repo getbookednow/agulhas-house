@@ -232,3 +232,23 @@ dialog::backdrop{background:rgba(11,33,49,.6)}
   .p3-card{padding:56px 20px 20px;text-align:center;align-items:center}
   .p3-step{left:50%;top:18px;transform:translateX(-50%)}
 }
+
+/* Who it's for */
+.groups{list-style:none;padding:0;margin:40px 0 0;display:grid;gap:26px}
+@media(min-width:620px){.groups{grid-template-columns:repeat(2,1fr);gap:32px}}
+@media(min-width:1000px){.groups{grid-template-columns:repeat(4,1fr)}}
+.groups li{border-top:1px solid var(--gold);padding-top:16px;display:flex;flex-direction:column}
+.groups h3{font-size:20px}
+.groups p{color:var(--muted);font-size:15px;margin:0 0 12px;flex:1}
+.groups a{font-weight:600;font-size:14px;align-self:flex-start;padding:8px 0}
+.from{margin-top:64px}
+.from>h3{font-size:28px}
+.from-grid{display:grid;background:#fff;border:1px solid var(--line);border-radius:3px;margin:24px 0 18px}
+.from-grid>div{padding:22px 24px}
+.from-grid>div+div{border-top:1px solid var(--line)}
+@media(min-width:820px){.from-grid{grid-template-columns:repeat(3,1fr)}.from-grid>div+div{border-top:0;border-left:1px solid var(--line)}}
+.from-grid h4{font:500 20px/1.2 var(--serif);color:var(--navy);margin:0 0 12px}
+.from-grid dl{margin:0;font-size:15px}
+.from-grid dt{color:var(--muted);font-size:13px}
+.from-grid dd{margin:0 0 10px}
+.from-note{font-size:15px;max-width:72ch}
